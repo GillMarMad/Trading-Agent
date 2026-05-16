@@ -1,0 +1,26 @@
+[Unit]
+Description=MetaTrader 5 Terminal (Wine)
+After=network.target display-manager.service
+Requires=display-manager.service
+
+[Service]
+Type=simple
+User=gmm
+Group=gmm
+Environment="DISPLAY=:0"
+Environment="WINEPREFIX=/home/gmm/.wine"
+Environment="WINEARCH=win64"
+
+# Start MetaTrader 5 with Wine
+ExecStart=/usr/bin/wine "/home/gmm/.wine/drive_c/Program Files/MetaTrader 5/terminal64.exe" /portable
+
+Restart=on-failure
+RestartSec=30
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mt5terminal
+
+[Install]
+WantedBy=multi-user.target

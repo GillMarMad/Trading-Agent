@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mt5cli"
+version = "0.1.0"
+description = "A command-line interface for MetaTrader 5 trading operations"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "MT5CLI Developer"}
+]
+keywords = ["metatrader", "mt5", "trading", "cli", "forex"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = [
+    "MetaTrader5>=5.0.45",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+bot = [
+    "discord.py>=2.3.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+mt5 = "mt5cli.cli:app"
+mt5bot = "mt5cli.bot:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/mt5cli"
+Issues = "https://github.com/yourusername/mt5cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mt5cli*"]

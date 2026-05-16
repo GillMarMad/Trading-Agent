@@ -1,0 +1,10 @@
+# Risk Rules — Trading Agent
+# All percentages are relative to account equity unless noted.
+
+max_risk_per_trade_pct: 1.0       # max % of equity at risk on a single trade
+max_total_open_risk_pct: 5.0      # max total % of equity across all open positions
+max_correlation_with_open: 0.70   # reject when directional corr > this value
+require_margin_buffer_pct: 20.0   # free margin must be >= N% of required margin after entry
+daily_loss_limit_pct: 3.0         # max % of day-start equity that can be lost in a session
+min_rr_ratio: 1.5                 # minimum R:R (warning only — does not block)
+leverage: 100                     # account leverage used for margin calculation

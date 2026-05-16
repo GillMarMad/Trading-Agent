@@ -1,0 +1,30 @@
+[Unit]
+Description=MT5CLI Discord Bot (Wine)
+After=network.target
+Wants=mt5terminal.service
+
+[Service]
+Type=simple
+User=gmm
+Group=gmm
+WorkingDirectory=/home/gmm/MT5CLI
+Environment="DISPLAY=:0"
+Environment="WINEPREFIX=/home/gmm/.wine"
+Environment="WINEARCH=win64"
+
+# Wait for MT5 to be ready before starting bot
+ExecStartPre=/bin/sleep 30
+
+# Run Python with Wine
+ExecStart=/usr/bin/wine /home/gmm/.wine/drive_c/users/gmm/AppData/Local/Programs/Python/Python311/python.exe -m mt5cli.bot
+
+Restart=always
+RestartSec=10
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=mt5bot
+
+[Install]
+WantedBy=multi-user.target

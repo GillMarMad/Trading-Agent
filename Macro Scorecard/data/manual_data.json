@@ -1,0 +1,298 @@
+{
+  "CHF": {
+    "gdp": {
+      "actual": 0.1,
+      "forecast": 0.2,
+      "previous": -0.4
+    },
+    "inflation": {
+      "actual": 0.3,
+      "forecast": 0.5,
+      "previous": 0.1
+    },
+    "manufacturing_pmi": {
+      "actual": 53.3,
+      "forecast": 47.2,
+      "previous": 47.4
+    },
+    "services_pmi": {
+      "actual": 53.3,
+      "forecast": 47.2,
+      "previous": 47.4
+    },
+    "retail_sales": {
+      "actual": 0.9,
+      "forecast": 1.5,
+      "previous": -0.6
+    },
+    "unemployment": {
+      "actual": 3.0,
+      "forecast": 3.0,
+      "previous": 3.0
+    },
+    "interest_rate": {
+      "actual": 0.0,
+      "forecast": 0.0,
+      "previous": 0.0
+    }
+  },
+  "USD": {
+    "gdp": {
+      "actual": 0.7,
+      "forecast": 1.4,
+      "previous": 4.4
+    },
+    "manufacturing_pmi": {
+      "actual": 52.3,
+      "forecast": 52.4,
+      "previous": 51.6
+    },
+    "services_pmi": {
+      "actual": 49.8,
+      "forecast": 51.1,
+      "previous": 51.7
+    },
+    "retail_sales": {
+      "actual": 0.6,
+      "forecast": 0.5,
+      "previous": -0.1
+    },
+    "inflation": {
+      "actual": 2.4,
+      "forecast": 2.4,
+      "previous": 2.4
+    },
+    "unemployment": {
+      "actual": 4.3,
+      "forecast": 4.4,
+      "previous": 4.4
+    },
+    "interest_rate": {
+      "actual": 3.75,
+      "forecast": 3.75,
+      "previous": 3.75
+    }
+  },
+  "EUR": {
+    "gdp": {
+      "actual": 0.2,
+      "forecast": 0.3,
+      "previous": 0.3
+    },
+    "manufacturing_pmi": {
+      "actual": 51.6,
+      "forecast": 51.4,
+      "previous": 50.8
+    },
+    "services_pmi": {
+      "actual": 50.2,
+      "forecast": 50.1,
+      "previous": 51.9
+    },
+    "retail_sales": {
+      "actual": -0.2,
+      "forecast": -0.2,
+      "previous": 0.0
+    },
+    "inflation": {
+      "actual": 2.5,
+      "forecast": 2.6,
+      "previous": 1.9
+    },
+    "unemployment": {
+      "actual": 6.2,
+      "forecast": 6.1,
+      "previous": 6.1
+    },
+    "interest_rate": {
+      "actual": 2.15,
+      "forecast": 2.15,
+      "previous": 2.15
+    }
+  },
+  "GBP": {
+    "gdp": {
+      "actual": 0.1,
+      "forecast": 0.1,
+      "previous": 0.1
+    },
+    "manufacturing_pmi": {
+      "actual": 51.0,
+      "forecast": 51.4,
+      "previous": 51.7
+    },
+    "services_pmi": {
+      "actual": 50.5,
+      "forecast": 51.2,
+      "previous": 53.9
+    },
+    "retail_sales": {
+      "actual": -0.4,
+      "forecast": -0.6,
+      "previous": 2.0
+    },
+    "inflation": {
+      "actual": 3.0,
+      "forecast": 3.0,
+      "previous": 3.0
+    },
+    "unemployment": {
+      "actual": 5.2,
+      "forecast": 5.3,
+      "previous": 5.2
+    },
+    "interest_rate": {
+      "actual": 3.75,
+      "forecast": 3.75,
+      "previous": 3.75
+    }
+  },
+  "JPY": {
+    "gdp": {
+      "actual": 0.3,
+      "forecast": 0.1,
+      "previous": -0.6
+    },
+    "manufacturing_pmi": {
+      "actual": 51.6,
+      "forecast": 51.6,
+      "previous": 51.4
+    },
+    "services_pmi": {
+      "actual": 53.4,
+      "forecast": 52.8,
+      "previous": 53.8
+    },
+    "retail_sales": {
+      "actual": -0.2,
+      "forecast": 0.9,
+      "previous": 1.8
+    },
+    "inflation": {
+      "actual": 1.3,
+      "forecast": null,
+      "previous": 1.5
+    },
+    "unemployment": {
+      "actual": 2.6,
+      "forecast": 2.7,
+      "previous": 2.7
+    },
+    "interest_rate": {
+      "actual": 0.75,
+      "forecast": 0.75,
+      "previous": 0.75
+    }
+  },
+  "AUD": {
+    "gdp": {
+      "actual": 0.8,
+      "forecast": 0.7,
+      "previous": 0.5
+    },
+    "manufacturing_pmi": {
+      "actual": 49.8,
+      "forecast": 50.1,
+      "previous": 51.0
+    },
+    "services_pmi": {
+      "actual": 46.3,
+      "forecast": 46.6,
+      "previous": 52.8
+    },
+    "retail_sales": {
+      "actual": 1.2,
+      "forecast": 0.4,
+      "previous": 0.1
+    },
+    "inflation": {
+      "actual": 3.6,
+      "forecast": 3.4,
+      "previous": 3.5
+    },
+    "unemployment": {
+      "actual": 4.3,
+      "forecast": 4.1,
+      "previous": 4.1
+    },
+    "interest_rate": {
+      "actual": 4.1,
+      "forecast": 4.1,
+      "previous": 3.85
+    }
+  },
+  "CAD": {
+    "gdp": {
+      "actual": -0.2,
+      "forecast": null,
+      "previous": 0.6
+    },
+    "manufacturing_pmi": {
+      "actual": 50.0,
+      "forecast": null,
+      "previous": 51.0
+    },
+    "services_pmi": {
+      "actual": 47.2,
+      "forecast": null,
+      "previous": 46.5
+    },
+    "retail_sales": {
+      "actual": 0.9,
+      "forecast": null,
+      "previous": 1.1
+    },
+    "inflation": {
+      "actual": 1.8,
+      "forecast": null,
+      "previous": 2.3
+    },
+    "unemployment": {
+      "actual": 6.7,
+      "forecast": 6.6,
+      "previous": 6.5
+    },
+    "interest_rate": {
+      "actual": 2.25,
+      "forecast": 2.25,
+      "previous": 2.25
+    }
+  },
+  "NZD": {
+    "gdp": {
+      "actual": 0.2,
+      "forecast": 0.5,
+      "previous": 0.9
+    },
+    "manufacturing_pmi": {
+      "actual": 55.0,
+      "forecast": null,
+      "previous": 55.1
+    },
+    "services_pmi": {
+      "actual": 48.0,
+      "forecast": null,
+      "previous": 50.7
+    },
+    "retail_sales": {
+      "actual": 0.9,
+      "forecast": 0.6,
+      "previous": 1.9
+    },
+    "inflation": {
+      "actual": 3.1,
+      "forecast": 3.0,
+      "previous": 3.0
+    },
+    "unemployment": {
+      "actual": 5.4,
+      "forecast": 5.3,
+      "previous": 5.3
+    },
+    "interest_rate": {
+      "actual": 2.25,
+      "forecast": 2.25,
+      "previous": 2.25
+    }
+  }
+}

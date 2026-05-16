@@ -1,0 +1,3 @@
+[submodule "cot_backend"]
+	path = cot_backend
+	url = git@github.com:gmmdev/cots_backend.git

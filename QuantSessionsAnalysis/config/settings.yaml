@@ -1,0 +1,35 @@
+sessions:
+  sydney:
+    name: "Sydney"
+    open_utc: "22:00"
+    next_session: "asia"
+  asia:
+    name: "Asia"
+    open_utc: "00:00"
+    next_session: "london"
+  london:
+    name: "London"
+    open_utc: "08:00"
+    next_session: "new_york"
+  new_york:
+    name: "New York"
+    open_utc: "13:00"
+    next_session: "sydney"
+
+range:
+  duration_minutes: 95
+  offset_minutes: 0
+
+candle_timeframe_minutes: 5
+
+assets:
+  EURUSD:
+    pip_multiplier: 10000
+  AUDUSD:
+    pip_multiplier: 10000
+  GBPUSD:
+    pip_multiplier: 10000
+  USDJPY:
+    pip_multiplier: 100
+  XAUUSD:
+    pip_multiplier: 10
